@@ -18,7 +18,7 @@ For example:
 
 ## Program:
 ```
-Program to solve N-Queens problem using Backtracking
+Program to generate all permutations using Backtracking
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
