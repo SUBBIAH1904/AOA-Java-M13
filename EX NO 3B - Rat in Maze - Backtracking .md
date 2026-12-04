@@ -24,7 +24,7 @@ Explanation: One possible way is : left -> down -> left -> down -> right -> down
 
 ## Program:
 ```
-Program to solve N-Queens problem using Backtracking
+Program to solve Rat in a Maze problem using Backtracking
 Developed by: Subbiah S
 Register Number: 212223220111
 ```
